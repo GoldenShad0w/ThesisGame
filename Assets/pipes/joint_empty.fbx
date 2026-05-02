@@ -1,0 +1,739 @@
+; FBX 7.3.0 project file
+; Created by the Blockbench FBX Exporter
+; ----------------------------------------------------
+; 
+
+FBXHeaderExtension:  {
+	FBXHeaderVersion: 1003
+	FBXVersion: 7300
+	EncryptionType: 0
+	CreationTimeStamp:  {
+		Version: 1000
+		Year: 2026
+		Month: 3
+		Day: 24
+		Hour: 12
+		Minute: 20
+		Second: 51
+		Millisecond: 492
+	}
+	Creator: "Blockbench 5.0.7"
+	SceneInfo: "SceneInfo::GlobalInfo", "UserData" {
+		Type: "UserData"
+		Version: 100
+		MetaData:  {
+			Version: 100
+			Title: ""
+			Subject: ""
+			Author: ""
+			Keywords: ""
+			Revision: ""
+			Comment: ""
+		}
+		Properties70:  {
+			P: "DocumentUrl", "KString", "Url", "", "C:\Users\Blockbench\foobar.fbx"
+			P: "SrcDocumentUrl", "KString", "Url", "", "C:\Users\Blockbench\foobar.fbx"
+			P: "Original", "Compound", "", ""
+			P: "Original|ApplicationVendor", "KString", "", "", "Blockbench"
+			P: "Original|ApplicationName", "KString", "", "", "Blockbench FBX Exporter"
+			P: "Original|ApplicationVersion", "KString", "", "", "5.0.7"
+			P: "Original|DateTime_GMT", "DateTime", "", "", "01/01/1970 00:00:00.000"
+			P: "Original|FileName", "KString", "", "", "/foobar.fbx"
+			P: "LastSaved", "Compound", "", ""
+			P: "LastSaved|ApplicationVendor", "KString", "", "", "Blockbench"
+			P: "LastSaved|ApplicationName", "KString", "", "", "Blockbench FBX Exporter"
+			P: "LastSaved|ApplicationVersion", "KString", "", "", "5.0.7"
+			P: "LastSaved|DateTime_GMT", "DateTime", "", "", "01/01/1970 00:00:00.000"
+			P: "Original|ApplicationNativeFile", "KString", "", "", ""
+		}
+	}
+}
+FileId: "iVFoobar"
+CreationTime: "2026-03-24 11:20:51:492"
+Creator: "Made with Blockbench"
+GlobalSettings:  {
+	Version: 1000
+	Properties70:  {
+		P: "UpAxis", "int", "Integer", "",1
+		P: "UpAxisSign", "int", "Integer", "",1
+		P: "FrontAxis", "int", "Integer", "",2
+		P: "FrontAxisSign", "int", "Integer", "",1
+		P: "CoordAxis", "int", "Integer", "",0
+		P: "CoordAxisSign", "int", "Integer", "",1
+		P: "OriginalUpAxis", "int", "Integer", "",-1
+		P: "OriginalUpAxisSign", "int", "Integer", "",1
+		P: "UnitScaleFactor", "double", "Number", "",1
+		P: "OriginalUnitScaleFactor", "double", "Number", "",1
+		P: "AmbientColor", "ColorRGB", "Color", "",0,0,0
+		P: "DefaultCamera", "KString", "", "", "Producer Perspective"
+		P: "TimeMode", "enum", "", "",0
+		P: "TimeSpanStart", "KTime", "Time", "",0
+		P: "TimeSpanStop", "KTime", "Time", "",46186158000
+		P: "CustomFrameRate", "double", "Number", "",24
+	}
+}
+
+; Documents Description
+;------------------------------------------------------------------
+
+Documents:  {
+	Count: 1
+	Document: 683812148 {
+		Scene: "Scene"
+		Properties70:  {
+			P: "SourceObject", "object", "", ""
+			P: "ActiveAnimStackName", "KString", "", "", ""
+		}
+		RootNode: 0
+	}
+}
+
+; Document References
+;------------------------------------------------------------------
+
+References: 
+
+; Object definitions
+;------------------------------------------------------------------
+
+Definitions:  {
+	Version: 100
+	Count: 25
+	ObjectType: "GlobalSettings" {
+		Count: 1
+	}
+	ObjectType: "Model" {
+		Count: 2
+		PropertyTemplate: "FbxNode" {
+			Properties70:  {
+				P: "QuaternionInterpolate", "enum", "", "",0
+				P: "RotationOffset", "Vector3D", "Vector", "",0,0,0
+				P: "RotationPivot", "Vector3D", "Vector", "",0,0,0
+				P: "ScalingOffset", "Vector3D", "Vector", "",0,0,0
+				P: "ScalingPivot", "Vector3D", "Vector", "",0,0,0
+				P: "TranslationActive", "bool", "", "",0
+				P: "TranslationMin", "Vector3D", "Vector", "",0,0,0
+				P: "TranslationMax", "Vector3D", "Vector", "",0,0,0
+				P: "TranslationMinX", "bool", "", "",0
+				P: "TranslationMinY", "bool", "", "",0
+				P: "TranslationMinZ", "bool", "", "",0
+				P: "TranslationMaxX", "bool", "", "",0
+				P: "TranslationMaxY", "bool", "", "",0
+				P: "TranslationMaxZ", "bool", "", "",0
+				P: "RotationOrder", "enum", "", "",5
+				P: "RotationSpaceForLimitOnly", "bool", "", "",0
+				P: "RotationStiffnessX", "double", "Number", "",0
+				P: "RotationStiffnessY", "double", "Number", "",0
+				P: "RotationStiffnessZ", "double", "Number", "",0
+				P: "AxisLen", "double", "Number", "",10
+				P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+				P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+				P: "RotationActive", "bool", "", "",0
+				P: "RotationMin", "Vector3D", "Vector", "",0,0,0
+				P: "RotationMax", "Vector3D", "Vector", "",0,0,0
+				P: "RotationMinX", "bool", "", "",0
+				P: "RotationMinY", "bool", "", "",0
+				P: "RotationMinZ", "bool", "", "",0
+				P: "RotationMaxX", "bool", "", "",0
+				P: "RotationMaxY", "bool", "", "",0
+				P: "RotationMaxZ", "bool", "", "",0
+				P: "InheritType", "enum", "", "",0
+				P: "ScalingActive", "bool", "", "",0
+				P: "ScalingMin", "Vector3D", "Vector", "",0,0,0
+				P: "ScalingMax", "Vector3D", "Vector", "",1,1,1
+				P: "ScalingMinX", "bool", "", "",0
+				P: "ScalingMinY", "bool", "", "",0
+				P: "ScalingMinZ", "bool", "", "",0
+				P: "ScalingMaxX", "bool", "", "",0
+				P: "ScalingMaxY", "bool", "", "",0
+				P: "ScalingMaxZ", "bool", "", "",0
+				P: "GeometricTranslation", "Vector3D", "Vector", "",0,0,0
+				P: "GeometricRotation", "Vector3D", "Vector", "",0,0,0
+				P: "GeometricScaling", "Vector3D", "Vector", "",1,1,1
+				P: "MinDampRangeX", "double", "Number", "",0
+				P: "MinDampRangeY", "double", "Number", "",0
+				P: "MinDampRangeZ", "double", "Number", "",0
+				P: "MaxDampRangeX", "double", "Number", "",0
+				P: "MaxDampRangeY", "double", "Number", "",0
+				P: "MaxDampRangeZ", "double", "Number", "",0
+				P: "MinDampStrengthX", "double", "Number", "",0
+				P: "MinDampStrengthY", "double", "Number", "",0
+				P: "MinDampStrengthZ", "double", "Number", "",0
+				P: "MaxDampStrengthX", "double", "Number", "",0
+				P: "MaxDampStrengthY", "double", "Number", "",0
+				P: "MaxDampStrengthZ", "double", "Number", "",0
+				P: "PreferedAngleX", "double", "Number", "",0
+				P: "PreferedAngleY", "double", "Number", "",0
+				P: "PreferedAngleZ", "double", "Number", "",0
+				P: "LookAtProperty", "object", "", ""
+				P: "UpVectorProperty", "object", "", ""
+				P: "Show", "bool", "", "",1
+				P: "NegativePercentShapeSupport", "bool", "", "",1
+				P: "DefaultAttributeIndex", "int", "Integer", "",-1
+				P: "Freeze", "bool", "", "",0
+				P: "LODBox", "bool", "", "",0
+				P: "Lcl Translation", "Lcl Translation", "", "A",0,0,0
+				P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+				P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+				P: "Visibility", "Visibility", "", "A",1
+				P: "Visibility Inheritance", "Visibility Inheritance", "", "",1
+			}
+		}
+	}
+	ObjectType: "Geometry" {
+		Count: 1
+		PropertyTemplate: "FbxMesh" {
+			Properties70:  {
+				P: "Color", "ColorRGB", "Color", "",0.8,0.8,0.8
+				P: "BBoxMin", "Vector3D", "Vector", "",0,0,0
+				P: "BBoxMax", "Vector3D", "Vector", "",0,0,0
+				P: "Primary Visibility", "bool", "", "",1
+				P: "Casts Shadows", "bool", "", "",1
+				P: "Receive Shadows", "bool", "", "",1
+			}
+		}
+	}
+	ObjectType: "Material" {
+		Count: 1
+		PropertyTemplate: "FbxSurfaceLambert" {
+			Properties70:  {
+				P: "ShadingModel", "KString", "", "", "Lambert"
+				P: "MultiLayer", "bool", "", "",0
+				P: "EmissiveColor", "Color", "", "A",0,0,0
+				P: "EmissiveFactor", "Number", "", "A",1
+				P: "AmbientColor", "Color", "", "A",0.2,0.2,0.2
+				P: "AmbientFactor", "Number", "", "A",1
+				P: "DiffuseColor", "Color", "", "A",0.8,0.8,0.8
+				P: "DiffuseFactor", "Number", "", "A",1
+				P: "Bump", "Vector3D", "Vector", "",0,0,0
+				P: "NormalMap", "Vector3D", "Vector", "",0,0,0
+				P: "BumpFactor", "double", "Number", "",1
+				P: "TransparentColor", "Color", "", "A",0,0,0
+				P: "TransparencyFactor", "Number", "", "A",0
+				P: "DisplacementColor", "ColorRGB", "Color", "",0,0,0
+				P: "DisplacementFactor", "double", "Number", "",1
+				P: "VectorDisplacementColor", "ColorRGB", "Color", "",0,0,0
+				P: "VectorDisplacementFactor", "double", "Number", "",1
+			}
+		}
+	}
+	ObjectType: "Texture" {
+		Count: 1
+		PropertyTemplate: "FbxFileTexture" {
+			Properties70:  {
+				P: "TextureTypeUse", "enum", "", "",0
+				P: "Texture alpha", "Number", "", "A",1
+				P: "CurrentMappingType", "enum", "", "",0
+				P: "WrapModeU", "enum", "", "",0
+				P: "WrapModeV", "enum", "", "",0
+				P: "UVSwap", "bool", "", "",0
+				P: "PremultiplyAlpha", "bool", "", "",1
+				P: "Translation", "Vector", "", "A",0,0,0
+				P: "Rotation", "Vector", "", "A",0,0,0
+				P: "Scaling", "Vector", "", "A",1,1,1
+				P: "TextureRotationPivot", "Vector3D", "Vector", "",0,0,0
+				P: "TextureScalingPivot", "Vector3D", "Vector", "",0,0,0
+				P: "CurrentTextureBlendMode", "enum", "", "",1
+				P: "UVSet", "KString", "", "", "default"
+				P: "UseMaterial", "bool", "", "",0
+				P: "UseMipMap", "bool", "", "",0
+			}
+		}
+	}
+	ObjectType: "Video" {
+		Count: 1
+		PropertyTemplate: "FbxVideo" {
+			Properties70:  {
+				P: "ImageSequence", "bool", "", "",0
+				P: "ImageSequenceOffset", "int", "Integer", "",0
+				P: "FrameRate", "double", "Number", "",0
+				P: "LastFrame", "int", "Integer", "",0
+				P: "Width", "int", "Integer", "",0
+				P: "Height", "int", "Integer", "",0
+				P: "Path", "KString", "XRefUrl", "", ""
+				P: "StartFrame", "int", "Integer", "",0
+				P: "StopFrame", "int", "Integer", "",0
+				P: "PlaySpeed", "double", "Number", "",0
+				P: "Offset", "KTime", "Time", "",0
+				P: "InterlaceMode", "enum", "", "",0
+				P: "FreeRunning", "bool", "", "",0
+				P: "Loop", "bool", "", "",0
+				P: "AccessMode", "enum", "", "",0
+			}
+		}
+	}
+	ObjectType: "AnimationStack" {
+		Count: 3
+		PropertyTemplate: "FbxAnimStack" {
+			Properties70:  {
+				P: "Description", "KString", "", "", ""
+				P: "LocalStart", "KTime", "Time", "",0
+				P: "LocalStop", "KTime", "Time", "",0
+				P: "ReferenceStart", "KTime", "Time", "",0
+				P: "ReferenceStop", "KTime", "Time", "",0
+			}
+		}
+	}
+	ObjectType: "AnimationLayer" {
+		Count: 3
+		PropertyTemplate: "FbxAnimLayer" {
+			Properties70:  {
+				P: "Weight", "Number", "", "A",100
+				P: "Mute", "bool", "", "",0
+				P: "Solo", "bool", "", "",0
+				P: "Lock", "bool", "", "",0
+				P: "Color", "ColorRGB", "Color", "",0.8,0.8,0.8
+				P: "BlendMode", "enum", "", "",0
+				P: "RotationAccumulationMode", "enum", "", "",0
+				P: "ScaleAccumulationMode", "enum", "", "",0
+				P: "BlendModeBypass", "ULongLong", "", "",0
+			}
+		}
+	}
+	ObjectType: "AnimationCurveNode" {
+		Count: 3
+		PropertyTemplate: "FbxAnimCurveNode" {
+			Properties70:  {
+				P: "d", "Compound", "", ""
+			}
+		}
+	}
+	ObjectType: "AnimationCurve" {
+		Count: 9
+	}
+}
+
+; Object properties
+;------------------------------------------------------------------
+
+Objects:  {
+	Model: 74908810, "Model::group", "Null" {
+		Version: 232
+		Properties70:  {
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "Lcl Translation", "Lcl Translation", "", "A",0,0,0
+			P: "RotationPivot", "Vector3D", "Vector", "",0,0,0
+			P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+			P: "RotationOrder", "enum", "", "",0
+		}
+		Shading: Y
+		Culling: "CullingOff"
+	}
+	Model: 78963347, "Model::cylinder", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "Lcl Translation", "Lcl Translation", "", "A",0,0,0
+			P: "RotationPivot", "Vector3D", "Vector", "",0,0,0
+			P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+			P: "RotationOrder", "enum", "", "",5
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+		}
+		Shading: Y
+		Culling: "CullingOff"
+	}
+	Geometry: 76516855, "Geometry::cylinder", "Mesh" {
+		Vertices: *54 {
+			a: 0,0,0,0,50,0,20.7106875,0,50,20.7106875,50,50,50,0,20.7106875,50,50,20.7106875,50,0,-20.7106875,50,50,-20.7106875,20.7106875,0,-50,20.7106875,50,-50,-20.7106875,0,-50,-20.7106875,50,-50,-50,0,-20.7106875,-50,50,-20.7106875,-50,0,20.7106875,-50,50,20.7106875,-20.7106875,0,50,-20.7106875,50,50
+		}
+		PolygonVertexIndex: *80 {
+			a: 4,2,-1,2,4,5,-4,3,5,-2,6,4,-1,4,6,7,-6,5,7,-2,8,6,-1,6,8,9,-8,7,9,-2,10,8,-1,8,10,11,-10,9,11,-2,12,10,-1,10,12,13,-12,11,13,-2,14,12,-1,12,14,15,-14,13,15,-2,16,14,-1,14,16,17,-16,15,17,-2,2,16,-1,16,2,3,-18,17,3,-2
+		}
+		GeometryVersion: 124
+		LayerElementNormal: 0 {
+			Version: 101
+			Name: ""
+			MappingInformationType: "ByPolygon"
+			ReferenceInformationType: "Direct"
+			Normals: *72 {
+				a: 0,-1,0,0.7071067811865476,0,0.7071067811865476,0,1,0,0,-1,0,1,0,0,0,1,0,0,-1,0,0.7071067811865476,0,-0.7071067811865476,0,1,0,0,-1,0,0,0,-1,0,1,0,0,-1,0,-0.7071067811865476,0,-0.7071067811865476,0,1,0,0,-1,0,-1,0,0,0,1,0,0,-1,0,-0.7071067811865476,0,0.7071067811865476,0,1,0,0,-1,0,0,0,1,0,1,0
+			}
+		}
+		LayerElementUV: 0 {
+			Version: 101
+			Name: ""
+			MappingInformationType: "ByPolygonVertex"
+			ReferenceInformationType: "Direct"
+			UV: *160 {
+				a: 0.01691236328125,0.9880411328125001,0.011958828125,1,0,0.9880411328125001,0,0.984375,0.012944140625,0.984375,0.012944140625,1,0,1,0,0.98308763671875,0.0119588671875,0.988041171875,0,1,0.015625,0.987055859375,0.015625,1,0,0.9935279296875,0,0.984375,0.012944140625,0.984375,0.012944140625,1,0,1,0.015625,0.987055859375,0.015625,1,0,0.9935279296875,0,0.98308763671875,0.0119588671875,0.988041171875,0,1,0,0.984375,0.012944140625,0.984375,0.012944140625,1,0,1,0.01691236328125,0.9880411328125001,0.011958828125,1,0,0.9880411328125001,0,0.984375,0.012944140625,0.984375,0.0064720703125,1,0,0.984375,0.012944140625,0.984375,0.012944140625,1,0,1,0.012944140625,1,0,1,0.0064720703125,0.984375,0,1,0.00495353515625,0.9880411328125001,0.01691236328125,1,0,0.984375,0.012944140625,0.984375,0.012944140625,1,0,1,0.0119588671875,1,0,0.99504646484375,0.0119588671875,0.98308763671875,0,1,0,0.987055859375,0.015625,0.9935279296875,0,0.984375,0.012944140625,0.984375,0.012944140625,1,0,1,0,1,0,0.987055859375,0.015625,0.9935279296875,0.0119588671875,1,0,0.99504646484375,0.0119588671875,0.98308763671875,0,0.984375,0.012944140625,0.984375,0.012944140625,1,0,1,0,1,0.00495353515625,0.9880411328125001,0.01691236328125,1,0.012944140625,1,0,1,0.0064720703125,0.984375,0,0.984375,0.012944140625,0.984375,0.012944140625,1,0,1,0,0.984375,0.012944140625,0.984375,0.0064720703125,1
+			}
+		}
+		LayerElementMaterial: 0 {
+			Version: 101
+			Name: ""
+			MappingInformationType: "AllSame"
+			ReferenceInformationType: "IndexToDirect"
+			Materials: *1 {
+				a: 0
+			}
+		}
+		Layer: 0 {
+			Version: 100
+			LayerElement:  {
+				Type: "LayerElementNormal"
+				TypedIndex: 0
+			}
+			LayerElement:  {
+				Type: "LayerElementMaterial"
+				TypedIndex: 0
+			}
+			LayerElement:  {
+				Type: "LayerElementUV"
+				TypedIndex: 0
+			}
+		}
+	}
+	Material: 77840983, "Material::empty_pipe.png", "" {
+		Version: 102
+		ShadingModel: "lambert"
+		MultiLayer: 0
+		Properties70:  {
+			P: "Emissive", "Vector3D", "Vector", "",0,0,0
+			P: "Ambient", "Vector3D", "Vector", "",0.2,0.2,0.2
+			P: "Diffuse", "Vector3D", "Vector", "",0.8,0.8,0.8
+			P: "Opacity", "double", "Number", "",1
+		}
+	}
+	Texture: 72200936, "Texture::empty_pipe.png", "" {
+		Type: "TextureVideoClip"
+		Version: 202
+		TextureName: "Texture::empty_pipe.png"
+		Media: "Video::empty_pipe.png"
+		FileName: "C:\Users\frido\Documents\thesis-game\assets\pipes\empty_pipe.png"
+		RelativeFilename: "empty_pipe.png"
+		ModelUVTranslation: 0,0
+		ModelUVScaling: 1,1
+		Texture_Alpha_Source: "None"
+		Cropping: 0,0,0,0
+	}
+	Video: 72993438, "Video::empty_pipe.png", "Clip" {
+		Type: "Clip"
+		Properties70:  {
+			P: "Path", "KString", "XRefUrl", "", "C:\Users\frido\Documents\thesis-game\assets\pipes\empty_pipe.png"
+		}
+		UseMipMap: 0
+		Filename: "C:\Users\frido\Documents\thesis-game\assets\pipes\empty_pipe.png"
+		RelativeFilename: "empty_pipe.png"
+		Content: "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"
+	}
+	AnimationStack: 76845845, "AnimStack::strain-loop", "" {
+		Properties70:  {
+			P: "LocalStop", "KTime", "Time", "",76977083954
+			P: "ReferenceStop", "KTime", "Time", "",76977083954
+		}
+	}
+	AnimationLayer: 71869783, "AnimLayer::strain-loop", "" {
+	}
+	AnimationCurveNode: 76591073, "AnimCurveNode::strain-loop.S", "" {
+		Properties70:  {
+			P: "d|X", "Number", "", "A",1
+			P: "d|Y", "Number", "", "A",1
+			P: "d|Z", "Number", "", "A",1
+		}
+	}
+	AnimationCurve: 72404794, "AnimCurve::strain-loop.SX", "" {
+		Default: 0
+		KeyVer: 4008
+		KeyTime: *5 {
+			a: 0,25017657344,34639618048,55808122880,76977078272
+		}
+		KeyValueFloat: *5 {
+			a: 1,1.2000000476837158,1.100000023841858,1.2999999523162842,1
+		}
+		KeyAttrFlags: *1 {
+			a: 24836
+		}
+		KeyAttrDataFloat: *4 {
+			a: 0,0,255790911,0
+		}
+		KeyAttrRefCount: *1 {
+			a: 5
+		}
+	}
+	AnimationCurve: 73543256, "AnimCurve::strain-loop.SY", "" {
+		Default: 0
+		KeyVer: 4008
+		KeyTime: *5 {
+			a: 0,25017657344,34639618048,55808122880,76977078272
+		}
+		KeyValueFloat: *5 {
+			a: 1,1,1,1,1
+		}
+		KeyAttrFlags: *1 {
+			a: 24836
+		}
+		KeyAttrDataFloat: *4 {
+			a: 0,0,255790911,0
+		}
+		KeyAttrRefCount: *1 {
+			a: 5
+		}
+	}
+	AnimationCurve: 77238033, "AnimCurve::strain-loop.SZ", "" {
+		Default: 0
+		KeyVer: 4008
+		KeyTime: *5 {
+			a: 0,25017657344,34639618048,55808122880,76977078272
+		}
+		KeyValueFloat: *5 {
+			a: 1,1.2000000476837158,1.100000023841858,1.2999999523162842,1
+		}
+		KeyAttrFlags: *1 {
+			a: 24836
+		}
+		KeyAttrDataFloat: *4 {
+			a: 0,0,255790911,0
+		}
+		KeyAttrRefCount: *1 {
+			a: 5
+		}
+	}
+	AnimationStack: 77304980, "AnimStack::idle", "" {
+		Properties70:  {
+			P: "LocalStop", "KTime", "Time", "",3848692546
+			P: "ReferenceStop", "KTime", "Time", "",3848692546
+		}
+	}
+	AnimationLayer: 73001235, "AnimLayer::idle", "" {
+	}
+	AnimationCurveNode: 70217521, "AnimCurveNode::idle.S", "" {
+		Properties70:  {
+			P: "d|X", "Number", "", "A",1
+			P: "d|Y", "Number", "", "A",1
+			P: "d|Z", "Number", "", "A",1
+		}
+	}
+	AnimationCurve: 75834162, "AnimCurve::idle.SX", "" {
+		Default: 0
+		KeyVer: 4008
+		KeyTime: *1 {
+			a: 1924577152
+		}
+		KeyValueFloat: *1 {
+			a: 1
+		}
+		KeyAttrFlags: *1 {
+			a: 24836
+		}
+		KeyAttrDataFloat: *4 {
+			a: 0,0,255790911,0
+		}
+		KeyAttrRefCount: *1 {
+			a: 1
+		}
+	}
+	AnimationCurve: 76777756, "AnimCurve::idle.SY", "" {
+		Default: 0
+		KeyVer: 4008
+		KeyTime: *1 {
+			a: 1924577152
+		}
+		KeyValueFloat: *1 {
+			a: 1
+		}
+		KeyAttrFlags: *1 {
+			a: 24836
+		}
+		KeyAttrDataFloat: *4 {
+			a: 0,0,255790911,0
+		}
+		KeyAttrRefCount: *1 {
+			a: 1
+		}
+	}
+	AnimationCurve: 72206582, "AnimCurve::idle.SZ", "" {
+		Default: 0
+		KeyVer: 4008
+		KeyTime: *1 {
+			a: 1924577152
+		}
+		KeyValueFloat: *1 {
+			a: 1
+		}
+		KeyAttrFlags: *1 {
+			a: 24836
+		}
+		KeyAttrDataFloat: *4 {
+			a: 0,0,255790911,0
+		}
+		KeyAttrRefCount: *1 {
+			a: 1
+		}
+	}
+	AnimationStack: 76780001, "AnimStack::underflow", "" {
+		Properties70:  {
+			P: "LocalStop", "KTime", "Time", "",44261734750
+			P: "ReferenceStop", "KTime", "Time", "",44261734750
+		}
+	}
+	AnimationLayer: 73356783, "AnimLayer::underflow", "" {
+	}
+	AnimationCurveNode: 76046053, "AnimCurveNode::underflow.S", "" {
+		Properties70:  {
+			P: "d|X", "Number", "", "A",1
+			P: "d|Y", "Number", "", "A",1
+			P: "d|Z", "Number", "", "A",1
+		}
+	}
+	AnimationCurve: 70093974, "AnimCurve::underflow.SX", "" {
+		Default: 0
+		KeyVer: 4008
+		KeyTime: *7 {
+			a: 0,5773269504,13470962688,21168656384,26941925376,38488465408,44261732352
+		}
+		KeyValueFloat: *7 {
+			a: 1,0.8999999761581421,1,0.8999999761581421,1,0.8999999761581421,1
+		}
+		KeyAttrFlags: *1 {
+			a: 24836
+		}
+		KeyAttrDataFloat: *4 {
+			a: 0,0,255790911,0
+		}
+		KeyAttrRefCount: *1 {
+			a: 7
+		}
+	}
+	AnimationCurve: 71154796, "AnimCurve::underflow.SY", "" {
+		Default: 0
+		KeyVer: 4008
+		KeyTime: *7 {
+			a: 0,5773269504,13470962688,21168656384,26941925376,38488465408,44261732352
+		}
+		KeyValueFloat: *7 {
+			a: 1,1,1,1,1,1,1
+		}
+		KeyAttrFlags: *1 {
+			a: 24836
+		}
+		KeyAttrDataFloat: *4 {
+			a: 0,0,255790911,0
+		}
+		KeyAttrRefCount: *1 {
+			a: 7
+		}
+	}
+	AnimationCurve: 77255044, "AnimCurve::underflow.SZ", "" {
+		Default: 0
+		KeyVer: 4008
+		KeyTime: *7 {
+			a: 0,5773269504,13470962688,21168656384,26941925376,38488465408,44261732352
+		}
+		KeyValueFloat: *7 {
+			a: 1,0.8999999761581421,1,0.8999999761581421,1,0.8999999761581421,1
+		}
+		KeyAttrFlags: *1 {
+			a: 24836
+		}
+		KeyAttrDataFloat: *4 {
+			a: 0,0,255790911,0
+		}
+		KeyAttrRefCount: *1 {
+			a: 7
+		}
+	}
+}
+
+; Object connections
+;------------------------------------------------------------------
+
+Connections:  {
+
+	;Model::group, Model::RootNode
+	C: "OO",74908810,0
+
+	;Model::cylinder, Model::group
+	C: "OO",78963347,74908810
+
+	;Geometry::cylinder, Model::cylinder
+	C: "OO",76516855,78963347
+
+	;Material::empty_pipe.png, Model::cylinder
+	C: "OO",77840983,78963347
+
+	;Texture::empty_pipe.png, Material::empty_pipe.png
+	C: "OP",72200936,77840983, "DiffuseColor"
+
+	;Video::empty_pipe.png, Texture::empty_pipe.png
+	C: "OO",72993438,72200936
+
+	;AnimLayer::strain-loop, AnimStack::strain-loop
+	C: "OO",71869783,76845845
+
+	;AnimCurveNode::strain-loop.S, Model::group
+	C: "OP",76591073,74908810, "Lcl Scaling"
+
+	;AnimCurveNode::strain-loop.S, AnimLayer::strain-loop
+	C: "OO",76591073,71869783
+
+	;AnimCurve::strain-loop.SX, AnimCurveNode::strain-loop.S
+	C: "OP",72404794,76591073, "d|X"
+
+	;AnimCurve::strain-loop.SY, AnimCurveNode::strain-loop.S
+	C: "OP",73543256,76591073, "d|Y"
+
+	;AnimCurve::strain-loop.SZ, AnimCurveNode::strain-loop.S
+	C: "OP",77238033,76591073, "d|Z"
+
+	;AnimLayer::idle, AnimStack::idle
+	C: "OO",73001235,77304980
+
+	;AnimCurveNode::idle.S, Model::group
+	C: "OP",70217521,74908810, "Lcl Scaling"
+
+	;AnimCurveNode::idle.S, AnimLayer::idle
+	C: "OO",70217521,73001235
+
+	;AnimCurve::idle.SX, AnimCurveNode::idle.S
+	C: "OP",75834162,70217521, "d|X"
+
+	;AnimCurve::idle.SY, AnimCurveNode::idle.S
+	C: "OP",76777756,70217521, "d|Y"
+
+	;AnimCurve::idle.SZ, AnimCurveNode::idle.S
+	C: "OP",72206582,70217521, "d|Z"
+
+	;AnimLayer::underflow, AnimStack::underflow
+	C: "OO",73356783,76780001
+
+	;AnimCurveNode::underflow.S, Model::group
+	C: "OP",76046053,74908810, "Lcl Scaling"
+
+	;AnimCurveNode::underflow.S, AnimLayer::underflow
+	C: "OO",76046053,73356783
+
+	;AnimCurve::underflow.SX, AnimCurveNode::underflow.S
+	C: "OP",70093974,76046053, "d|X"
+
+	;AnimCurve::underflow.SY, AnimCurveNode::underflow.S
+	C: "OP",71154796,76046053, "d|Y"
+
+	;AnimCurve::underflow.SZ, AnimCurveNode::underflow.S
+	C: "OP",77255044,76046053, "d|Z"
+}
+
+; Takes section
+;------------------------------------------------------------------
+
+Takes:  {
+	Current: ""
+	Take: "strain-loop" {
+		FileName: "strain-loop.tak"
+		LocalTime: 0,76977083954
+		ReferenceTime: 0,76977083954
+	}
+	Take: "idle" {
+		FileName: "idle.tak"
+		LocalTime: 0,3848692546
+		ReferenceTime: 0,3848692546
+	}
+	Take: "underflow" {
+		FileName: "underflow.tak"
+		LocalTime: 0,44261734750
+		ReferenceTime: 0,44261734750
+	}
+}

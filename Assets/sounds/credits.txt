@@ -1,0 +1,11 @@
+All of these sound effects were taken from https://pixabay.com/
+
+Here are the exact credits:
+success: https://pixabay.com/sound-effects/technology-correct-472358/
+fail: https://pixabay.com/sound-effects/film-special-effects-fail-234710/
+water dripping: https://pixabay.com/sound-effects/nature-water-dripping-364450/
+strain effect: https://pixabay.com/sound-effects/film-special-effects-creaking-wood-199971/
+pump effect: https://pixabay.com/sound-effects/film-special-effects-old-hand-pump-329811/
+button sound: https://pixabay.com/sound-effects/film-special-effects-button-press-382713/
+flow increase part 1: https://pixabay.com/sound-effects/film-special-effects-level-up-06-370051/
+flow increase part 2: https://pixabay.com/sound-effects/film-special-effects-water-splash-199583/
